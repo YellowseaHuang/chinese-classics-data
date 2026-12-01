@@ -1,0 +1,252 @@
+[
+ {
+  "book": "史记",
+  "author": "司马迁",
+  "start": "前 104",
+  "end": "前 91",
+  "type": "私修",
+  "volumes": 130,
+  "note": "承父谈遗稿；记事至汉武帝太初年间",
+  "url": "https://popbook.com/mz/shiji/"
+ },
+ {
+  "book": "汉书",
+  "author": "班固",
+  "start": "62",
+  "end": "82",
+  "type": "私修",
+  "volumes": 100,
+  "note": "续父班彪《后传》；八表与《天文志》为班昭、马续续成",
+  "url": "https://popbook.com/mz/hanshu/"
+ },
+ {
+  "book": "后汉书",
+  "author": "范晔",
+  "start": "约 432",
+  "end": "445",
+  "type": "私修",
+  "volumes": 120,
+  "note": "纪传未毕而卒；志为晋司马彪《续汉书》补入",
+  "url": ""
+ },
+ {
+  "book": "三国志",
+  "author": "陈寿",
+  "start": "约 280",
+  "end": "289",
+  "type": "私修",
+  "volumes": 65,
+  "note": "魏、蜀、吴三书原各自单行，后合为一书",
+  "url": "https://popbook.com/mz/sanguoz/"
+ },
+ {
+  "book": "晋书",
+  "author": "房玄龄等",
+  "start": "646",
+  "end": "648",
+  "type": "官修",
+  "volumes": 130,
+  "note": "唐设史馆，二十余人分撰；始载“载记”记十六国",
+  "url": "https://popbook.com/mz/jinshu/"
+ },
+ {
+  "book": "宋书",
+  "author": "沈约",
+  "start": "487",
+  "end": "488",
+  "type": "官修",
+  "volumes": 100,
+  "note": "南齐永明五年奉敕撰，纪传一年而成，志后补",
+  "url": "https://popbook.com/mz/songshu/"
+ },
+ {
+  "book": "南齐书",
+  "author": "萧子显",
+  "start": "约 537",
+  "end": "537",
+  "type": "私修",
+  "volumes": 59,
+  "note": "萧子显自陈“私撰”，梁武帝许之",
+  "url": "https://popbook.com/mz/nanqishu/"
+ },
+ {
+  "book": "梁书",
+  "author": "姚思廉",
+  "start": "629",
+  "end": "636",
+  "type": "官修",
+  "volumes": 56,
+  "note": "承父姚察旧稿，唐初设馆后成书",
+  "url": "https://popbook.com/mz/liangshu/"
+ },
+ {
+  "book": "陈书",
+  "author": "姚思廉",
+  "start": "629",
+  "end": "636",
+  "type": "官修",
+  "volumes": 36,
+  "note": "与《梁书》同时修成",
+  "url": "https://popbook.com/mz/chenshu/"
+ },
+ {
+  "book": "魏书",
+  "author": "魏收",
+  "start": "551",
+  "end": "554",
+  "type": "官修",
+  "volumes": 130,
+  "note": "北齐设修史局；创《释老志》记佛道",
+  "url": "https://popbook.com/mz/weishu/"
+ },
+ {
+  "book": "北齐书",
+  "author": "李百药",
+  "start": "636",
+  "end": "636",
+  "type": "官修",
+  "volumes": 50,
+  "note": "承父李德林旧稿",
+  "url": ""
+ },
+ {
+  "book": "周书",
+  "author": "令狐德棻等",
+  "start": "636",
+  "end": "636",
+  "type": "官修",
+  "volumes": 50,
+  "note": "与《北齐书》《隋书》同年成",
+  "url": ""
+ },
+ {
+  "book": "隋书",
+  "author": "魏征等",
+  "start": "636",
+  "end": "656",
+  "type": "官修",
+  "volumes": 85,
+  "note": "纪传 636 年成，十志 656 年成（《五代史志》）",
+  "url": ""
+ },
+ {
+  "book": "南史",
+  "author": "李延寿",
+  "start": "约 643",
+  "end": "659",
+  "type": "私修",
+  "volumes": 80,
+  "note": "承父李大师稿；表上后获批准",
+  "url": "https://popbook.com/mz/nanshi/"
+ },
+ {
+  "book": "北史",
+  "author": "李延寿",
+  "start": "约 643",
+  "end": "659",
+  "type": "私修",
+  "volumes": 100,
+  "note": "与《南史》同体例，通记北朝至隋",
+  "url": "https://popbook.com/mz/beishi/"
+ },
+ {
+  "book": "旧唐书",
+  "author": "刘昫等",
+  "start": "940",
+  "end": "945",
+  "type": "官修",
+  "volumes": 200,
+  "note": "后晋设馆，多据唐代实录国史，故史料原始",
+  "url": "https://popbook.com/mz/jiutangshu/"
+ },
+ {
+  "book": "新唐书",
+  "author": "欧阳修、宋祁",
+  "start": "1044",
+  "end": "1060",
+  "type": "官修",
+  "volumes": 225,
+  "note": "宋仁宗设局，历时十七年；志、表更完备",
+  "url": "https://popbook.com/mz/xintangshu/"
+ },
+ {
+  "book": "旧五代史",
+  "author": "薛居正等",
+  "start": "973",
+  "end": "974",
+  "type": "官修",
+  "volumes": 150,
+  "note": "原名《五代史》；今本系清四库馆从《永乐大典》辑佚",
+  "url": "https://popbook.com/mz/jiuwudaishi/"
+ },
+ {
+  "book": "新五代史",
+  "author": "欧阳修",
+  "start": "1036",
+  "end": "1053",
+  "type": "私修",
+  "volumes": 74,
+  "note": "欧阳修私撰，藏于家，身后始出",
+  "url": "https://popbook.com/mz/xinwudaishi/"
+ },
+ {
+  "book": "宋史",
+  "author": "脱脱等",
+  "start": "1343",
+  "end": "1345",
+  "type": "官修",
+  "volumes": 496,
+  "note": "元顺帝设局，两年半成书，二十四史中卷帙最巨",
+  "url": "https://popbook.com/mz/songshi/"
+ },
+ {
+  "book": "辽史",
+  "author": "脱脱等",
+  "start": "1344",
+  "end": "1344",
+  "type": "官修",
+  "volumes": 116,
+  "note": "与《金史》同年，因史料少而成书快",
+  "url": "https://popbook.com/mz/liaoshi/"
+ },
+ {
+  "book": "金史",
+  "author": "脱脱等",
+  "start": "1344",
+  "end": "1344",
+  "type": "官修",
+  "volumes": 135,
+  "note": "三史并列，各予正统，不争华夷",
+  "url": "https://popbook.com/mz/jinshi/"
+ },
+ {
+  "book": "元史",
+  "author": "宋濂等",
+  "start": "1369",
+  "end": "1370",
+  "type": "官修",
+  "volumes": 210,
+  "note": "明洪武二年、三年两次开局，共 331 天成书",
+  "url": "https://popbook.com/mz/yuanshi/"
+ },
+ {
+  "book": "明史",
+  "author": "张廷玉等",
+  "start": "1679",
+  "end": "1739",
+  "type": "官修",
+  "volumes": 332,
+  "note": "清康熙十八年开明史馆，至乾隆四年刊成，历时 60 年",
+  "url": "https://popbook.com/mz/mingshi/"
+ },
+ {
+  "book": "清史稿",
+  "author": "赵尔巽等",
+  "start": "1914",
+  "end": "1927",
+  "type": "官修",
+  "volumes": 529,
+  "note": "北洋政府设清史馆；未定稿，故称“稿”",
+  "url": "https://popbook.com/mz/qingshigao/"
+ }
+]
